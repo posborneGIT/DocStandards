@@ -14,7 +14,7 @@ Format authority for Legacy Logic Labs engineering design documents. Derived fro
 | 4 | Source documents consolidated | Document, Content carried into this document (only when earlier documents are merged) |
 | 5 | Contents | Numbered section list, then appendices on one line |
 | 6 | List of figures, List of tables | No., Title, Section |
-| 7 | Sections 1–14 | See the template `templates/docs/edd_e_pre_d_01.md` |
+| 7 | Sections 1–14 | See the template `templates/edd-e-pre-d-01.md` |
 | 8 | Appendices A–F | Glossary, Nomenclature, Assumptions and data to confirm, Reference data, Methods considered and set aside, Index |
 
 | Rule | Reason |

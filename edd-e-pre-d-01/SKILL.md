@@ -1,5 +1,5 @@
 ---
-name: edd_e_pre_d_01
+name: edd-e-pre-d-01
 description: Produce a Legacy Logic Labs engineering design document (EDD) — controlled front matter, summary-first numbered sections, typeset formulas, captioned figures, numbered tables, appendices and index, with the fixed print header and footer; load when writing or reformatting a design, feasibility or proposal document for engineering and maintenance management
 surfaces: [claude-code, cowork, claude-ai]
 status: active
@@ -7,14 +7,14 @@ last_validated: 2026-12-10
 category: docs
 model_tested: [claude-fable-5-2]
 kb_refs: []
-templates: [docs/edd_e_pre_d_01.md]
+templates: [edd-e-pre-d-01.md]
 ---
 ## When to use
 A design, feasibility or proposal document that both decision-makers and engineers will read and that
 must survive technical review. Reference build: `PCM-EDD-001 Rev 0`, Per-Cylinder Condition Monitoring
 for Heated Platen Presses (34 pages, 10 figures, 15 tables, 12 equations).
 
-Not for technician paperwork (`maintenance-doc`), manuals (`equipment-manual`) or wiring (`wiring-guide`).
+Not for technician paperwork, equipment manuals or wiring documents.
 
 ## Inputs
 | Input | Required | Default |
@@ -27,8 +27,8 @@ Not for technician paperwork (`maintenance-doc`), manuals (`equipment-manual`) o
 | Prepared by | No | Patrick Osborne |
 
 ## Steps
-1. Read `refs/edd_e_pre_d_01.md`. It is the format authority for this document type.
-2. Copy `templates/docs/edd_e_pre_d_01.md`; fill the document control block first.
+1. Read `refs/edd-e-pre-d-01.md`. It is the format authority for this document type.
+2. Copy `templates/edd-e-pre-d-01.md`; fill the document control block first.
 3. Write section 1 last, from the finished body. Every other section opens with its conclusion sentence.
 4. Number every table and figure; build the lists of figures and tables and the index from the final numbering.
 5. Tag every unmeasured value `(calculated)`, `(assumed)` or `(TBC)` and collect them in Appendix C.
@@ -55,17 +55,17 @@ python refs/edd_print_format.py raw.docx -o "PCM-EDD-001 Rev 0 (Pre-design) - Sh
 | Footer | `<DOC-ID> Rev <X> (<Stage>) · <Short title> · Legacy Logic Labs` | `Page X of Y` |
 
 8 pt, grey `595959`, 0.5 pt rule `A6A6A6` (below the header, above the footer), same on every page
-including the first. Do not hand-edit them; rerun the script. Full dimensions are in `refs/edd_e_pre_d_01.md` §7.
+including the first. Do not hand-edit them; rerun the script. Full dimensions are in `refs/edd-e-pre-d-01.md` §7.
 
-## Relation to epi-doc-standards
-| House rule | In an EDD |
+## Document conventions
+| Item | Rule |
 |---|---|
 | Doc ID | `<PROJ>-EDD-NNN` |
-| Revision | Rev 0 = pre-design, not for construction; Rev A = first design release; Rev B+ with ECN table |
-| `[VERIFY]` tag | Replaced by `(calculated)` / `(assumed)` / `(TBC)`; `(TBC)` is the `[VERIFY]` equivalent |
-| `[VERIFY] items` table | Appendix C — Assumptions and data to confirm |
-| Tables over prose | Unchanged |
-| Never invent tags, part numbers, setpoints | Unchanged |
+| Revision | Rev 0 = pre-design, not for construction; Rev A = first design release; Rev B+ with a change table |
+| Unmeasured values | Tagged `(calculated)`, `(assumed)` or `(TBC)` |
+| Values to confirm | Collected in Appendix C — Assumptions and data to confirm |
+| Layout | Tables over prose |
+| Invented data | Never invent tags, part numbers, prices or setpoints |
 
 ## Verification
 | Check | Pass condition |

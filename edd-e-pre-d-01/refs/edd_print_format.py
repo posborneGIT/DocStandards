@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Apply the Legacy Logic Labs EDD print format to a .docx (edd_e_pre_d_01.md sections 6 and 7).
+"""Apply the Legacy Logic Labs EDD print format to a .docx (edd-e-pre-d-01.md sections 6 and 7).
 
 Sets US Letter page geometry, the fixed running header and footer, compact typography,
 navy headings, a new page per numbered section, and keep-together rules for tables,
